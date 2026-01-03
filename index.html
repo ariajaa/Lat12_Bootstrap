@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Toko Online | MyStore</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-primary fixed-top">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="#">MyStore Ari</a>
+    <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="menu">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link active" href="#">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#produk">Produk</a></li>
+        <li class="nav-item"><a class="nav-link" href="#kontak">Kontak</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="container-fluid bg-light mt-5 pt-5">
+  <div class="container py-5">
+    <div class="row align-items-center">
+      <div class="col-md-6">
+        <h1 class="fw-bold">Belanja Mudah & Murah</h1>
+        <p class="lead">Temukan produk terbaik dengan harga terjangkau</p>
+        <button class="btn btn-primary btn-lg">Belanja Sekarang</button>
+      </div>
+      <div class="col-md-6">
+        <img src="image/belanja.png" width="1200" height="600 px"  class="card-img-top img-fluid">>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRODUK -->
+<section id="produk" class="container py-5">
+  <h2 class="text-center fw-bold mb-4">Produk Unggulan</h2>
+
+  <div class="row g-4">
+    <div class="col-md-4">
+      <div class="card h-100 shadow">
+        <img src="image/Sepatu.jpg" width="600" height="600 px"  class="card-img-top img-fluid">
+        <div class="card-body text-center">
+          <h5 class="card-title">Sepatu Sneakers</h5>
+          <p class="card-text">Rp 450.000</p>
+          <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#beliModal">
+            Beli
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="card h-100 shadow">
+        <img src="image/Jam Tangan.jpg" width="600" height="600 px"  class="card-img-top img-fluid">
+        <div class="card-body text-center">
+          <h5 class="card-title">Jam Tangan</h5>
+          <p class="card-text">Rp 300.000</p>
+          <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#beliModal">
+            Beli
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="card h-100 shadow">
+        <img src="image/Sweater.jpeg" width="600" height="600 px"  class="card-img-top img-fluid">
+        <div class="card-body text-center">
+          <h5 class="card-title">Sweater</h5>
+          <p class="card-text">Rp 200.000</p>
+          <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#beliModal">
+            Beli
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MODAL -->
+<div class="modal fade" id="beliModal">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title">Form Pembelian</h5>
+        <button class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+
+      <div class="modal-body">
+        <input type="text" class="form-control mb-3" placeholder="Nama">
+        <input type="text" class="form-control mb-3" placeholder="Alamat">
+        <input type="number" class="form-control mb-3" placeholder="Jumlah">
+      </div>
+
+      <div class="modal-footer">
+        <button class="btn btn-secondary" data-bs-dismiss="modal">Batal</button>
+        <button class="btn btn-primary">Pesan</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- FOOTER / KONTAK -->
+<footer id="kontak" class="bg-primary text-white text-center py-4">
+  <h5 class="fw-bold mb-3">Hubungi Kami</h5>
+
+  <p class="mb-1">
+    📞 WhatsApp :
+    <a href="https://wa.me/6282313851051" target="_blank" class="text-white text-decoration-none">
+      0823-1385-1051
+    </a>
+  </p>
+
+  <p class="mb-1">
+    📧 Email :
+    <a href="mailto:mystore@gmail.com" class="text-white text-decoration-none">
+      juniarinurshofa@gmail.com
+    </a>
+  </p>
+
+  <hr class="border-light">
+  <p class="mb-0">© 2025 MyStore Ari | Toko Online Bootstrap</p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
